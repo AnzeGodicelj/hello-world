@@ -1,0 +1,13 @@
+trial,n,enrol_years,drug,median_followup_y,age,female_pct,ldl_mgdl,diabetes_pct,secondary_prev_pct,high_intensity_statin_pct,prior_mi_pct,recent_acs,era,memo_match_0to5,verification
+PREVAIL,9541,2022-24,obicetrapib,,65,31,103,45,100,70,,no (>3 months),2020s,,memo + sponsor deck
+BROADWAY,2530,2021-24,obicetrapib,1.0,65.4,33.7,98.2,37.9,89,70.1,,no,2020s,4.44,memo
+FOURIER,27564,2013-16,evolocumab,2.2,62.5,24.6,92,36.6,100,69.3,81,no (>4 weeks),2010s,3.3,memo
+REDUCE-IT,8179,2011-16,icosapent ethyl,4.9,64,28.8,75,58.5,70.7,,45.2,no,2010s,4.03,memo
+ACCELERATE,12092,2012-15,evacetrapib,2.2,64.9,23,81,68,100,,,one third,2010s,3.64,memo; LDL and diabetes recalled
+IMPROVE-IT,18144,2005-10,ezetimibe,6.0,63.6,24.3,94,27,100,,,all,2000s,3.47,memo; LDL and diabetes recalled
+STRENGTH,13078,2014-20,omega-3 CA,3.5,62.5,34.9,75,70,56,,,no,2010s,2.62,memo
+REVEAL,30449,2011-13,anacetrapib,4.1,67,16.1,61,37.2,100,100,,no,2010s,2.46,memo
+CLEAR Outcomes,13970,2016-22,bempedoic acid,3.4,65.5,48.2,139,45.6,70,0,,no,2020s,2.12,memo
+VESALIUS-CV,12257,2019-21,evolocumab,4.6,66,43,115,60,,,0,no,2020s,,fetched + inherited
+ODYSSEY OUTCOMES,18924,2012-15,alirocumab,2.8,58,25,87,29,100,89,,all,2010s,,inherited
+ORION-4,16124,2018-21,inclisiran,5.0,70,,96,23,100,53,,no,2020s,,inherited (design paper)

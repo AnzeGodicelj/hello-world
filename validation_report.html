@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>PREVAIL validation report</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+<style>body{font-family:Helvetica,Arial,sans-serif;max-width:980px;margin:24px auto;font-size:13px;line-height:1.45;color:#263345} table{border-collapse:collapse;font-size:12px} td,th{border:1px solid #B7C0CC;padding:4px 8px;text-align:left} th{background:#F1EDF7} h1,h3{color:#40306D}</style></head>
+<body>
+<header id="title-block-header">
+<h1 class="title">PREVAIL validation report</h1>
+</header>
+<h1 id="prevail-validation-report">PREVAIL validation report</h1>
+<p>Run 2026-12-01 22:45 · mode full · runtime 130 s · <strong>73 of 73
+checks passed</strong></p>
+<p>Versions tested: python 3.13.18, numpy 2.5.3, scipy 1.18.1, pandas
+2.3.3, matplotlib 3.11.2, lifelines 0.30.3, ipywidgets 8.1.9,
+prevail_lib 1.1.0</p>
+<h2 id="hand">hand</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>four patients: U = 1, V = 1/2, Z = 1/sqrt(0.5)</td>
+<td>PASS</td>
+<td>U=1.0, V=0.5, Z=1.4142</td>
+</tr>
+<tr class="even">
+<td>B censored at month 4: U = 7/6, V = 17/36</td>
+<td>PASS</td>
+<td>U=1.166667, V=0.472222, Z=1.6977</td>
+</tr>
+<tr class="odd">
+<td>B edit changes only the month-3 row</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>swap arms of A and B: month-1 contribution -0.5, total score 0</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>tie: variance d<em>p</em>(1-p)*(n-d)/(n-1) = 0.4</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>twelve patients (nb02 8A): U = 395/462, V = 347555/213444</td>
+<td>PASS</td>
+<td>U=0.8550, V=1.6283, Z=0.6700</td>
+</tr>
+<tr class="odd">
+<td>twelve patients, P3 censored at 10: only the month-9 row changes; U
+= 47/66</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Bland &amp; Altman glioma data: O/E 14/22.48 and 28/19.52,
+chi-square 6.88</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>units: 4.0 per 100 PY -&gt; 3.921% one-year risk; 4.55% risk -&gt;
+4.657 per 100 PY</td>
+<td>PASS</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="trusted">trusted</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>log-rank (continuous times): Z^2 equals lifelines chi-square</td>
+<td>PASS</td>
+<td>3.64503 vs 3.64503</td>
+</tr>
+<tr class="even">
+<td>one-step HR exp(-U/V) within 2% of the Cox HR</td>
+<td>PASS</td>
+<td>0.8139 vs 0.8142</td>
+</tr>
+<tr class="odd">
+<td>log-rank with ties (same tie convention): equals lifelines</td>
+<td>PASS</td>
+<td>3.42133 vs 3.42133</td>
+</tr>
+<tr class="even">
+<td>glioma log-rank: Z^2 equals lifelines chi-square (7.497)</td>
+<td>PASS</td>
+<td>7.4966</td>
+</tr>
+<tr class="odd">
+<td>Kaplan-Meier past month 3 for the four patients = 3/8</td>
+<td>PASS</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="analytic">analytic</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Schoenfeld HR 0.85, power 0.9, alpha 0.05 = memo 1592</td>
+<td>PASS</td>
+<td>1591.3</td>
+</tr>
+<tr class="even">
+<td>Schoenfeld HR 0.85, power 0.9, alpha 0.01 = memo 2254</td>
+<td>PASS</td>
+<td>2253.4</td>
+</tr>
+<tr class="odd">
+<td>Schoenfeld HR 0.8, power 0.8, alpha 0.01 = memo 939</td>
+<td>PASS</td>
+<td>938.2</td>
+</tr>
+<tr class="even">
+<td>Schoenfeld HR 0.8, power 0.8, alpha 0.05 = memo 631</td>
+<td>PASS</td>
+<td>630.5</td>
+</tr>
+<tr class="odd">
+<td>memo Lan-DeMets OBF at 70%: Z = 2.438, alpha spent 0.01477, critical
+HRs 0.864 / 0.845</td>
+<td>PASS</td>
+<td>Z=2.4380</td>
+</tr>
+<tr class="even">
+<td>recalibrated final boundary integrates to 0.02500 over a grid of
+interim cutoffs and fractions</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>power formula vs event-level simulation (HR 0.85, 1,200 events, Z
+2.576) within 1 point</td>
+<td>PASS</td>
+<td>0.5962 vs 0.5945</td>
+</tr>
+<tr class="even">
+<td>corr(Z_interim, Z_final) = sqrt(information fraction)</td>
+<td>PASS</td>
+<td>0.8856</td>
+</tr>
+<tr class="odd">
+<td>mean Z = theta*sqrt(D/4); SD = 1; cross-endpoint correlation as
+specified</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>joint crossing: bivariate-Normal integral vs simulation within 0.3
+point</td>
+<td>PASS</td>
+<td>0.3729 vs 0.3721</td>
+</tr>
+</tbody>
+</table>
+<h2 id="null">null</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>F05, MACE-4 alone can stop (rule B): P(any primary win</td>
+<td>null) = 0.025</td>
+<td>PASS</td>
+</tr>
+<tr class="even">
+<td>F05, both endpoints needed to stop (rule A): error does not exceed
+0.025</td>
+<td>PASS</td>
+<td>0.02472</td>
+</tr>
+<tr class="odd">
+<td>interim MACE-4 crossing under null = 0.005</td>
+<td>PASS</td>
+<td>0.00503</td>
+</tr>
+<tr class="even">
+<td>patient-level null (20,000 trials of 9,541 people, real log-rank):
+any primary win within 3 SE of 0.025</td>
+<td>PASS</td>
+<td>0.0250 +/- 0.0011; mean Z4 -0.0065 (SE 0.0071), SD 1.0029</td>
+</tr>
+<tr class="odd">
+<td>patient-level null: SD of Z within 2% of 1 for both endpoints</td>
+<td>PASS</td>
+<td>1.0029, 1.0093</td>
+</tr>
+<tr class="even">
+<td>patient-level null: both endpoints cross at interim is rarer than
+MACE-4 alone</td>
+<td>PASS</td>
+<td>both 0.0029; MACE-4 alone 0.0059</td>
+</tr>
+</tbody>
+</table>
+<h2 id="accounting">accounting</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>patient conservation: 9,541 people, 1:1 allocation</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>D3 &lt;= D4 and counts grow with a later cutoff</td>
+<td>PASS</td>
+<td>1071/580 -&gt; 1321/739</td>
+</tr>
+<tr class="odd">
+<td>no one's first hard event precedes their first MACE-4 event</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>no first event is counted after death, loss or the data cutoff</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>every counted event has exactly one trigger component</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>same-episode procedures never change composite counts (MI is the
+trigger)</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>with procedures removed MACE-4 = MACE-3 (engine)</td>
+<td>PASS</td>
+<td>1224.659 vs 1224.659</td>
+</tr>
+<tr class="even">
+<td>competing risks: P(still at risk) + P(left by any cause) = 1 at 4.5
+years</td>
+<td>PASS</td>
+<td>1.000000000000</td>
+</tr>
+<tr class="odd">
+<td>blinded anchor reproduced: pooled one-year MACE-4 risk = 4.40%</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>top-down counts: pooled one-year risk matches the anchor; hard share
+lies between its year-one value and its value at maximum follow-up</td>
+<td>PASS</td>
+<td>share 0.533 at interim, 0.557 at final</td>
+</tr>
+</tbody>
+</table>
+<h2 id="engine">engine</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>event counts: engine within 1% of patient-level mean (declared
+tolerance)</td>
+<td>PASS</td>
+<td>D4 1115.6 vs 1114.6; D3 589.0 vs 589.2</td>
+</tr>
+<tr class="even">
+<td>mean Z: engine within 3.5 Monte Carlo SE of patient-level mean</td>
+<td>PASS</td>
+<td>Z4 1.944 vs 1.871 (SE 0.029)</td>
+</tr>
+<tr class="odd">
+<td>time-step convergence: 24 vs 96 steps per year differ by &lt;
+0.05%</td>
+<td>PASS</td>
+<td>1115.573 vs 1115.575</td>
+</tr>
+<tr class="even">
+<td>null effect: expected score 0, effective HR 1</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>MACE-3/MACE-4 score correlation from histories lies between 0.55 and
+0.80</td>
+<td>PASS</td>
+<td>0.723 (sqrt(hard share) = 0.727)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="reproducibility">reproducibility</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>same seed gives identical results</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>seed-to-seed SD is consistent with the Monte Carlo SE formula
+(within a factor of 2)</td>
+<td>PASS</td>
+<td>SD 0.0022 vs formula 0.0025</td>
+</tr>
+<tr class="odd">
+<td>joint probability bounds and identities hold for every route</td>
+<td>PASS</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="alternative">alternative</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>alternative rate basis + front-loaded enrollment + Pocock spend runs
+end to end with valid outputs</td>
+<td>PASS</td>
+<td>D4 1157/1397; interim Z 2.012; win by full 0.507</td>
+</tr>
+<tr class="even">
+<td>changed inputs reach the outputs (counts and probabilities differ
+from default)</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>component engine under front-loaded enrollment gives more interim
+events than back-loaded</td>
+<td>PASS</td>
+<td>1249 vs 1116</td>
+</tr>
+</tbody>
+</table>
+<h2 id="revision">revision</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>FOURIER MACE-4 source is the 4-point composite 0.83 (0.77-0.90) with
+1,512 placebo events</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>BROADWAY MACE-3 risk ratio and interval reproduce from the published
+counts (44/1685 vs 22/843)</td>
+<td>PASS</td>
+<td>RR 1.001, SE 0.258</td>
+</tr>
+<tr class="odd">
+<td>every derived hard-share row equals its two counts</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>procedure hazards reproduce BROADWAY's one-year hard share and the
+sponsor's 20-24% uplift</td>
+<td>PASS</td>
+<td>share 0.470, uplift 1.218</td>
+</tr>
+<tr class="odd">
+<td>hard share rises with follow-up in both routes</td>
+<td>PASS</td>
+<td>component 0.470 -&gt; 0.542</td>
+</tr>
+<tr class="even">
+<td>component split multipliers preserve the CTT group effect
+(event-weighted average within 5% of 1)</td>
+<td>PASS</td>
+<td>coronary 1.016, procedures 0.994</td>
+</tr>
+<tr class="odd">
+<td>endpoint variants: urgent-only has fewer events than the amended
+endpoint; 10-Q wording adds events and moves both HRs toward 1</td>
+<td>PASS</td>
+<td>urgent-only 916 vs 1116; MACE-3 589 -&gt; 642</td>
+</tr>
+<tr class="even">
+<td>with_changes returns a copy and leaves the original assumptions
+untouched</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>more LDL-C lowering never lowers the central win-by-full (paired
+draws)</td>
+<td>PASS</td>
+<td>0.475 &lt; 0.557 &lt; 0.682</td>
+</tr>
+<tr class="even">
+<td>central forecast pools the two evidence routes (lies between
+them)</td>
+<td>PASS</td>
+<td>0.560</td>
+</tr>
+<tr class="odd">
+<td>benefit multiplier: all five calibration trials fall inside their
+published intervals after calibration; ratios lie between 0.5 and
+0.8</td>
+<td>PASS</td>
+<td>0.60, 0.53, 0.79, 0.63, 0.68</td>
+</tr>
+<tr class="even">
+<td>documented failure is still visible: calibrated CTT does NOT predict
+ACCELERATE</td>
+<td>PASS</td>
+<td>predicted 0.887 vs 0.91-1.11</td>
+</tr>
+<tr class="odd">
+<td>choices table: every row has a value, a reason and an alternative;
+every link is http(s), a project file or blank; every section used by
+the notebooks exists</td>
+<td>PASS</td>
+<td>39 rows, 37 with links</td>
+</tr>
+<tr class="even">
+<td>every ledger row points to a source listed in sources.csv</td>
+<td>PASS</td>
+<td>36 source keys used</td>
+</tr>
+</tbody>
+</table>
+<h2 id="controls">controls</h2>
+<table>
+<thead>
+<tr class="header">
+<th>check</th>
+<th>result</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>interactive control exercised in a live kernel: event_selector</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>interactive control exercised in a live kernel:
+twelve_patient_control</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>interactive control exercised in a live kernel: alpha_slider</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>interactive control exercised in a live kernel:
+events_hr_control</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>interactive control exercised in a live kernel:
+fallback_matches</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>interactive control exercised in a live kernel: static_path</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>interactive control exercised in a live kernel:
+nb03_transport_control</td>
+<td>PASS</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>interactive control exercised in a live kernel:
+nb04_interim_calculator</td>
+<td>PASS</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-these-checks-do-not-establish">What these checks do not
+establish</h2>
+<p>They verify arithmetic, accounting and statistical calibration of the
+code. They do not validate the clinical assumptions (LDL-C durability,
+family weights, benefit per mmol/L, hard-event share, the undisclosed
+MACE-3 hurdle and final rule). The test in notebook 04, section 7c,
+documents one failure: lipid scaling does not predict ACCELERATE.</p>
+</body>
+</html>

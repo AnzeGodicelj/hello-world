@@ -1,0 +1,75 @@
+name,value,low,high,units,category,basis,used_by,note
+as_of_date,2026-12-01,,,date,scope,project decision,all,pre-readout cutoff; later information excluded
+n_randomized,9541,9000,9541,people,design_disclosed,ledger P01,calendar; simulator,
+alloc_treated,0.5,0.5,0.5,fraction,design_disclosed,ledger P02,everything,1:1 -> information is D/4
+interim_p4_two_sided,0.01,0.001,0.05,probability,design_disclosed,ledger P12,decision rules,value disclosed; two-sidedness is a modeling choice
+interim_p3_two_sided,0.05,0.01,0.1,probability,design_modeled,ledger P13 (undisclosed),decision rules,sponsor decision we cannot see; biggest design unknown at interim
+final_alpha_two_sided,0.05,0.01,0.05,probability,design_modeled,convention; ledger P14,decision rules,"policy F05: overall alpha, final boundary recalibrated for the interim look"
+final_p_strict_two_sided,0.01,0.01,0.05,probability,design_modeled,ledger P14,decision rules,policy F01: nominal p<0.01 at final
+d4_interim,1200,1100,1300,first events,design_modeled,"ledger P09, P10",matched-count comparison,approximate sponsor statement
+final_over_interim,1.275,1.25,1.3,ratio,design_modeled,ledger P11,matched-count comparison,"-> about 1,530 final events"
+hard_share_y1,0.47,0.44,0.62,share D3/D4,natural_history,"ledger H05, B14, S07",top-down counts,share of first MACE-4 events matched by a hard event among people followed ONE year (BROADWAY); 0.62 = comparator-like alternative
+hard_share_slope_per_year,0.025,0.0,0.05,share per extra year of follow-up,natural_history,"ledger T11, W01-W18",top-down counts,"procedures are front-loaded, hard events keep coming (FOURIER share rose about 0.03 per year)"
+score_corr_34,0.7,0.5,0.9,correlation,natural_history,estimated in nb03 from simulated histories,top-down joint probabilities,correlation of MACE-3 and MACE-4 log-rank scores at one look
+true_effect_corr_34,0.8,0.5,0.95,correlation,efficacy,judgment,top-down joint probabilities,how closely the two true log-HRs move together across possible worlds
+enroll_start,2022-03,,,year-month,calendar,ledger P03,calendar,
+enroll_months,27,26,28,months,calendar,ledger P03,calendar,March 2022 to May 2024
+enroll_shape,back-loaded,,,flat | back-loaded | front-loaded,calendar,median follow-up ~3.5 y at Dec 2026 (P16),calendar,back-loaded reproduces the disclosed median
+interim_cutoff,2026-12-15,,,date,calendar,ledger P17,calendar,"data cutoff, not the announcement"
+final_cutoff,2027-12-15,,,date,calendar,ledger P17,calendar,one year after interim
+exit_cum_4p5y,0.1,0.05,0.15,probability,calendar,memo p.7,calendar; top-down,"loss to follow-up plus non-endpoint death over 4.5 y, both arms"
+blinded_y1_pooled_risk,0.044,0.04,0.049,probability,natural_history,ledger P20,anchor in routes 2 and 3,"POOLED arms; sponsor chart, Investor Day slide 94"
+late_rate_multiplier,0.8,0.65,1.0,ratio,natural_history,"ledger M09, T04-T06",top-down counts,composite hazard after year 1 relative to year 1
+rate_basis,pooled_anchor,,,pooled_anchor | placebo_rate,natural_history,project decision,top-down counts,alternative uses placebo_rate_per100py below
+placebo_rate_per100py,4.0,3.7,4.3,first events per 100 placebo PY,natural_history,ledger P21,alternative rate basis,"memo design back-solve for the ORIGINAL endpoint; kept editable, not the default"
+h_chd_death,0.55,0.4,0.75,"per 100 placebo PY, year 1, before anchoring",natural_history,"ledger B09, T09",component route,only the MIX matters; level is re-anchored to the blinded risk
+h_nonfatal_mi,1.35,1.0,1.8,"per 100 placebo PY, year 1, before anchoring",natural_history,"ledger B10, T09",component route,
+h_isch_stroke,0.6,0.45,0.85,"per 100 placebo PY, year 1, before anchoring",natural_history,"ledger B11, T09",component route,
+h_urgent_revasc,1.71,1.2,2.4,"per 100 placebo PY, year 1, before anchoring",natural_history,calibrated in nb03 to ledger H05 and P23,component route,first URGENT procedures not triggered by an MI
+h_other_revasc,1.18,0.6,1.9,"per 100 placebo PY, year 1, before anchoring",natural_history,calibrated in nb03 to ledger H05 and P23,component route,elective / other coronary procedures
+late_mult_chd_death,1.0,0.9,1.2,ratio,natural_history,judgment; CLARIFY-like flat,component route,hazard after year 1 / year 1
+late_mult_mi,0.85,0.7,1.0,ratio,natural_history,ledger T05,component route,
+late_mult_stroke,1.0,0.9,1.1,ratio,natural_history,ledger T06,component route,
+late_mult_urgent_revasc,0.75,0.55,1.0,ratio,natural_history,ledger T04,component route,
+late_mult_other_revasc,0.6,0.4,1.0,ratio,natural_history,"ledger T04, N03",component route,front-loaded procedures
+h_other_death,1.4,1.0,2.0,per 100 PY,natural_history,judgment,component route,non-CHD death; ends follow-up; not an endpoint
+h_loss,0.9,0.3,1.5,per 100 PY,natural_history,judgment,component route,withdrawal / loss; independent censoring
+fatal_stroke_frac,0.1,0.05,0.2,fraction,natural_history,inherited judgment,component route,ischemic strokes that are fatal
+same_episode_revasc_frac,0.5,0.3,0.7,fraction,natural_history,judgment,component route,MIs with a procedure in the same episode; MI is the trigger
+ldl_baseline_mgdl,103,95,110,mg/dL,efficacy,sponsor deck via memo,lipid scaling,
+ldl_pct_lowering,0.24,0.2,0.326,fraction,efficacy,ledger B17,lipid scaling,CENTRAL: placebo-adjusted LDL-C lowering at ONE YEAR in everyone randomized (BROADWAY)
+ldl_pct_high,0.326,0.3,0.36,fraction,efficacy,ledger B13,LDL sensitivity case,day-84 (peak) value: assumes the fading seen by day 365 does not matter for events
+ldl_pct_low,0.2,0.15,0.24,fraction,efficacy,judgment: one more step of the day-84 to day-365 fade,LDL sensitivity case,what if lowering keeps fading over 3-4 years of PREVAIL
+nonhdl_baseline_mgdl,133,125,140,mg/dL,efficacy,ledger P25,REVEAL scaling,PREVAIL blinded baseline non-HDL-C
+nonhdl_pct_lowering,0.23,0.19,0.294,fraction,efficacy,ledger B23,REVEAL scaling,CENTRAL: day-365 value; moves together with the LDL-C case
+nonhdl_pct_high,0.294,0.28,0.31,fraction,efficacy,ledger B21,LDL sensitivity case,day-84 value
+nonhdl_pct_low,0.19,0.15,0.23,fraction,efficacy,judgment (same proportional fade as LDL-C),LDL sensitivity case,
+mgdl_per_mmol,38.67,38.67,38.67,mg/dL per mmol/L,efficacy,unit conversion,lipid scaling,cholesterol
+apob_discount,0.72,0.55,1.0,multiplier on log effect,efficacy,"ledger B17, B26: ApoB fell 0.58 as much as LDL-C; statins about 0.80",sensitivity,CETP inhibitors lower ApoB (particle number) less than their LDL-C lowering suggests
+apob_baseline_mgdl,97,90,100,mg/dL,efficacy,ledger P25,ApoB-basis sensitivity,PREVAIL blinded baseline ApoB
+apob_pct_lowering,0.138,0.12,0.189,fraction,efficacy,ledger B26,ApoB-basis sensitivity,day-365 placebo-adjusted ApoB lowering; day 84 was 18.9%
+apob_drop_reveal,12,12,12,mg/dL,efficacy,ledger C01,ApoB-basis sensitivity,anacetrapib lowered ApoB by 12 mg/dL (18%)
+extra_hard_10q,0.08,0.0,0.15,fraction of the year-one hard hazard,natural_history,"ledger C24 vs C03 (1,604 vs 1,483 events)",endpoint-wording sensitivity,"10-Q wording (cardiovascular death, any stroke) adds hard events the drug is assumed not to prevent"
+nonhdl_drop_reveal,17,17,17,mg/dL,efficacy,ledger C01,REVEAL scaling,
+maturity_year1,0.5,0.3,1.0,fraction of mature log effect,efficacy,"ledger T01-T03, B03-B04",duration adjustment,year-1 effect relative to later years
+ldl_drop_fourier,56,50,60,mg/dL,efficacy,ledger C06,LDL-family scaling,
+ldl_drop_vesalius,63,55,65,mg/dL,efficacy,ledger C08,LDL-family scaling,109 vs 45 mg/dL at 48 weeks
+ldl_drop_clear,29,22,29,mg/dL,efficacy,ledger C10,LDL-family scaling,at 6 months; time-averaged lower
+ldl_drop_odyssey,45,40,55,mg/dL,efficacy,inherited notebook,LDL-family scaling,
+ldl_drop_improveit,16,15,17,mg/dL,efficacy,ledger C13,LDL-family scaling,
+accelerate_lipid_scale,1.0,0.8,1.3,ratio,efficacy,judgment: similar ApoB lowering,CETP-family scaling,evacetrapib vs obicetrapib atherogenic-particle lowering
+transport_sd_direct,0.1,0.0,0.2,log-HR units,efficacy,judgment,top-down,extra uncertainty: 1-year exploratory data applied to 3.5-4.5 y
+transport_sd_cetp,0.06,0.0,0.15,log-HR units,efficacy,judgment,top-down,"different molecule, assays, population"
+transport_sd_ldl,0.05,0.0,0.15,log-HR units,efficacy,judgment,top-down,different mechanism and population
+w_family_direct,0.25,0.0,0.6,weight,efficacy,judgment,top-down mixture,direct obicetrapib evidence
+w_family_cetp,0.25,0.0,0.6,weight,efficacy,judgment,top-down mixture,same-class outcomes trials
+w_family_ldl,0.5,0.0,1.0,weight,efficacy,judgment,top-down mixture,LDL-lowering trials scaled to obicetrapib's absolute lowering
+eff_scalar_mean,0.75,0.5,1.0,multiplier on CTT log effects,efficacy,"calibrated in nb03 D3 to ledger C06, C09, C10, C13, C02",component route,1.0 = the benefit per mmol/L seen in the CTT statin trials; five modern add-on trials delivered 0.5-0.8 of that
+eff_scalar_sd,0.25,0.15,0.4,multiplier units,efficacy,judgment: spread of the five calibration trials plus drug-specific uncertainty,component route,uncertainty about that multiplier; 1.0 is one SD above the mean
+class_failure_prob,0.1,0.0,0.3,probability,efficacy,"judgment from ACCELERATE (C04, C22)",component route,world in which LDL lowering by CETP inhibition gives no benefit
+w_memo_in_central,0.0,0.0,0.34,weight,efficacy,project decision,central forecast,share of the central forecast's possible worlds taken from the memo route (0 = evidence routes only)
+seed,20261201,,,integer,simulation,project decision,all random draws,change to see Monte Carlo noise
+n_draws_fast,40000,,,draws,simulation,teaching default,nb02-nb04,Monte Carlo SE about 0.25 point at a 50% probability
+n_draws_forecast,400000,,,draws,simulation,forecast setting,nb03-nb04,Monte Carlo SE about 0.08 point
+n_trials_fast,300,,,simulated trials,simulation,teaching default,nb03,patient-level; Monte Carlo SE about 2.9 points
+n_trials_forecast,2000,,,simulated trials,simulation,forecast setting,nb03,patient-level; Monte Carlo SE about 1.1 points; under a minute
